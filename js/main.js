@@ -20,6 +20,19 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
   }
 
+  // Home: hide the mobile call bar while the hero call button is on screen
+  var bar = document.querySelector('.mobile-bar.is-hidden');
+  var heroCall = document.querySelector('.home-hero .hero-actions .btn-primary');
+  if (bar) {
+    if (heroCall && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        bar.classList.toggle('is-hidden', entries[entries.length - 1].intersectionRatio >= 0.99);
+      }, { rootMargin: '-60px 0px 0px 0px', threshold: [0, 0.99] }).observe(heroCall);
+    } else {
+      bar.classList.remove('is-hidden');
+    }
+  }
+
   // Branch region filter
   var filters = document.querySelectorAll('.filter');
   filters.forEach(function (btn) {

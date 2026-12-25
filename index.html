@@ -20,7 +20,7 @@
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/main.css?v=20261225">
   <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "해시스 비즈센터", "alternateName": "HAESIS Biz Center", "url": "https://haesis.kr/", "telephone": "+82-507-1363-2983", "email": "haesys29@gmail.com", "logo": "https://haesis.kr/images/logo.png"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "비상주사무실 주소로 사업자등록이 정말 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 계약하시면 사업자등록에 필요한 임대(전대)차 계약서를 드리고, 이 계약서로 홈택스나 세무서에서 사업자등록을 신청하시면 됩니다. 만약 사업자등록이 반려되면 이용료를 100% 환불해 드립니다."}}, {"@type": "Question", "name": "어떤 업종으로 등록할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "해시스 지점은 1·2종 근린생활시설이라 대부분의 업종을 등록할 수 있습니다. 다만 식품 제조처럼 면적이나 시설 기준이 있는 인허가 업종은 등록이 어려울 수 있으니 계약 전에 상담해 주세요."}}, {"@type": "Question", "name": "직접 방문해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "방문하지 않으셔도 됩니다. 상담, 결제, 계약서 작성까지 모두 온라인 비대면으로 진행합니다."}}, {"@type": "Question", "name": "보증금이나 추가 비용이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "보증금, 예치금, 별도 추가 요금이 모두 없습니다. 이용료는 월 1만원대부터이며 지점과 상품에 따라 다르니 상담 시 정확히 안내해 드립니다."}}, {"@type": "Question", "name": "우편물과 세무서 실사는 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "사업장으로 오는 우편물은 지점에서 체계적으로 관리합니다. 세무서 등에서 현장 확인을 나오는 경우에도 대응할 수 있도록 사무 환경을 갖추고 있습니다."}}, {"@type": "Question", "name": "계약 기간은 어떻게 정하나요?", "acceptedAnswer": {"@type": "Answer", "text": "사업 상황에 맞춰 계약 기간을 자유롭게 정할 수 있습니다. 원하시는 기간을 상담 때 말씀해 주세요."}}, {"@type": "Question", "name": "법인 설립이나 세무 기장도 도와주나요?", "acceptedAnswer": {"@type": "Answer", "text": "법인 설립부터 세무 기장까지 협력 전문가를 연결해 드립니다. 창업 초기에 자주 묻는 세금 정보는 사업자·세금 가이드에도 정리해 두었습니다."}}]}</script>
@@ -37,48 +37,53 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="pill"><b>NEW</b>용인 · 화성 · 인천 6개 지점 운영 중</span>
-          <h1>사업자 주소,<br><em>월 1만원대</em>로<br>바로 시작하세요</h1>
-          <p class="hero-lead">해시스 비즈센터는 보증금 없이 이용하는 비상주사무실과 소호사무실입니다. 계약부터 사업자등록까지 비대면으로 끝냅니다.</p>
+    <section class="hero home-hero">
+      <div class="container home-grid">
+        <div class="home-head">
+          <p class="home-kicker">해시스 비즈센터 <span>용인·화성·인천 6개 지점</span></p>
+          <h1><span class="nw">사업자등록용 <em>주소</em>와</span><br><span class="nw"><em>사무실</em>을 빌려드립니다</span></h1>
+          <p class="hero-lead">온라인 셀러, 프리랜서, 신설 법인이 사업장 주소나 작은 사무실이 필요할 때 이용합니다.</p>
+        </div>
+        <div class="choices">
+          <a class="choice" href="services.html#virtual">
+            <img src="images/choice-address.webp" alt="해시스 비즈센터 용인 기흥점 입구 간판" width="200" height="200">
+            <span class="choice-body">
+              <span class="choice-need">주소만 필요하다면</span>
+              <strong class="choice-name">비상주사무실</strong>
+              <span class="choice-desc">출근 없이 주소만 등록, 우편물도 관리</span>
+              <span class="choice-foot"><b>이용료 월 1만원대부터</b><span class="choice-more">자세히<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </span>
+          </a>
+          <a class="choice" href="services.html#soho">
+            <img src="images/choice-office.webp" alt="해시스 비즈센터 용인 동백점의 개별 사무실" width="200" height="200">
+            <span class="choice-body">
+              <span class="choice-need">일할 자리가 필요하다면</span>
+              <strong class="choice-name">소호사무실</strong>
+              <span class="choice-desc">책상·의자 있는 내 공간에 출근해 근무</span>
+              <span class="choice-foot"><b>이용료는 상담 안내</b><span class="choice-more">자세히<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </span>
+          </a>
+        </div>
+        <div class="home-actions">
           <div class="hero-actions">
-            <a class="btn btn-primary" href="tel:050713632983"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>무료 상담 0507-1363-2983</a>
-            <a class="btn btn-ghost" href="branches.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>가까운 지점 찾기</a>
+            <a class="btn btn-primary" href="tel:050713632983"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>전화 상담 0507-1363-2983</a>
+            <a class='btn btn-ghost' href="branches.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>가까운 지점 찾기</a>
           </div>
           <ul class="hero-checks">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>보증금·추가요금 0원</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>반려 시 100% 환불</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>100% 비대면 계약</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>보증금 0원</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>방문 없이 계약</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>등록 안 되면 전액 환불</li>
           </ul>
-        </div>
-        <div class="hero-media">
-          <picture>
-            <source srcset="images/office.webp" type="image/webp">
-            <img src="images/office.jpg" width="860" height="360" alt="창밖으로 산이 보이는 해시스 비즈센터 사무 공간" fetchpriority="high">
-          </picture>
-          <div class="float-card float-a"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><div><strong>등록 반려 시 100% 환불</strong><span>안심하고 시작하세요</span></div></div>
-          <div class="float-card float-b"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg></div><div><strong>비대면 계약</strong><span>방문 없이 진행</span></div></div>
         </div>
       </div>
     </section>
-
-    <div class="container">
-      <div class="stats">
-        <div class="stat reveal"><strong>0원</strong><span>보증금 · 예치금 · 추가요금</span></div>
-        <div class="stat reveal"><strong>100%</strong><span>사업자등록 반려 시 환불</span></div>
-        <div class="stat reveal"><strong>6곳</strong><span>용인 · 화성 · 인천 지점</span></div>
-        <div class="stat reveal"><strong>1·2종 근생</strong><span>대부분 업종 등록 가능</span></div>
-      </div>
-    </div>
 
     <section class="section">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">SERVICES</span>
-          <h2 class="section-title">필요한 만큼만, 합리적으로</h2>
-          <p class="section-desc">주소만 필요한 창업 초기부터 내 자리가 필요한 성장기까지 맞는 상품을 고르세요.</p>
+          <h2 class="section-title">비상주사무실, 소호사무실, 공간대여</h2>
+          <p class="section-desc">주소만 필요한지, 일할 자리도 필요한지에 따라 고르세요.</p>
         </div>
         <div class="grid grid-3">
           <a class="card reveal" href="services.html#virtual"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><span class="tag">가장 많이 찾는</span><h3 style="margin-top:12px">비상주사무실</h3><p>사업자등록용 주소와 우편물 관리. 온라인 셀러, 프리랜서, 1인 법인에 적합합니다.</p><span class="more">자세히 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
@@ -252,11 +257,11 @@
     </div>
   </footer>
 
-  <div class="mobile-bar">
+  <div class="mobile-bar is-hidden">
     <a class="btn btn-primary" href="tel:050713632983"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>전화 상담</a>
     <a class="btn btn-ghost" href="branches.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>지점 찾기</a>
   </div>
 
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=20261225" defer></script>
 </body>
 </html>
